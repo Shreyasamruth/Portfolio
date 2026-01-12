@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block title %}Projects - Shreyas A{% endblock %}
+
+{% block content %}
+<h1 class="section-heading">Selected Projects</h1>
+
+<div class="flex-col">
+    <!-- Project 1 -->
+    <div class="glass-card">
+        <div class="flex-between">
+            <div>
+                <h2 class="mb-1">Digital Fashion Designer</h2>
+                <span class="highlight"
+                    style="font-size: 0.9rem; border: 1px solid var(--accent-cyan); padding: 2px 8px; border-radius: 4px;">11/2025
+                    - Present</span>
+            </div>
+            <div>
+                <a href="#" class="btn-neon" style="font-size: 0.8rem; padding: 0.5rem 1rem;">View Details</a>
+            </div>
+        </div>
+        <p class="text-secondary mt-1">
+            An intelligent AI-powered system that analyzes uploaded fashion images and recommends suitable outfit
+            styles.
+            Uses image processing and machine learning techniques to enable users to explore fashion categories
+            effortlessly
+            and receive personalized output based on visual analysis.
+        </p>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="glass-card">
+        <h2 class="mb-1">Sign Language Interpreter</h2>
+        <span class="highlight-purple" style="font-size: 0.9rem;">08/2025 - 09/2025</span>
+        <p class="text-secondary mt-1">
+            Designed to enhance travel in Mysuru, this system enables text-to-sign and sign-to-text communication.
+            It integrates interactive tools like virtual palace tours, personalized itineraries, and cultural guides
+            to offer an inclusive and enriching experience.
+        </p>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="glass-card">
+        <div class="flex-between">
+            <h2 class="mb-1">Pneumonia Detection</h2>
+            <span class="highlight-purple" style="font-weight: 600;">TensorFlow</span>
+        </div>
+        <p class="text-secondary mt-1">
+            Analyzing chest X-rays using Convolutional Neural Networks (CNN) and TensorFlow.
+            Validated settings for real-time detection and efficient model deployment in healthcare.
+        </p>
+    </div>
+</div>
+{% endblock %}

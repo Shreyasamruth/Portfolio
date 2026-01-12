@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact - Shreyas A{% endblock %}
+
+{% block content %}
+<div class="glass-card text-center" style="max-width: 800px; margin: 2rem auto;">
+    <h1 style="font-size: 2.5rem;" class="mb-1">Initialize Connection</h1>
+    <p class="text-secondary mb-3">
+        Ready to collaborate on the next generation of AI solutions?
+    </p>
+
+    <div class="mb-2">
+        <a href="mailto:shreyasamruth18@gmail.com" class="btn-neon" style="font-size: 1.1rem;">
+            shreyasamruth18@gmail.com
+        </a>
+    </div>
+
+    <!-- Download CV Button -->
+    <div class="mb-3">
+        <a href="{{ url_for('static', filename='resume.pdf') }}" class="btn-neon" download>
+            Download CV
+        </a>
+    </div>
+
+    <div class="grid-2-col mt-large">
+        <div>
+            <h3 class="mb-1">Phone</h3>
+            <p class="text-secondary">
+                <a href="tel:+917022047288" style="color: inherit; text-decoration: none; transition: color 0.3s;">
+                    +91 7022047288
+                </a>
+            </p>
+        </div>
+        <div>
+            <h3 class="mb-1">Location</h3>
+            <p class="text-secondary">Malavalli, Mandya</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

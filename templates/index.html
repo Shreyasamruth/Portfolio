@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="mt-large">
+    <div class="hero-container">
+        <div class="hero-text">
+            <h1 class="hero-title">
+                Shreyas<span class="highlight">.</span>A
+            </h1>
+            <h2 id="typewriter" class="hero-subtitle mb-2"
+                data-text="Aspiring AI Engineer | Machine Learning | Data Analytics">
+            </h2>
+
+            <div class="mt-3">
+                <a href="{{ url_for('work') }}" class="btn-neon">View Projects</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Shreyas A" class="profile-photo">
+        </div>
+    </div>
+</section>
+
+<section class="grid-3-col mt-large">
+    <div class="glass-card">
+        <h3 class="highlight mb-1">01. Innovate</h3>
+        <p class="text-secondary">Using Neural Networks to solve complex real-world problems.</p>
+    </div>
+    <div class="glass-card">
+        <h3 class="highlight mb-1">02. Analyze</h3>
+        <p class="text-secondary">Turning raw data into actionable strategic insights.</p>
+    </div>
+    <div class="glass-card">
+        <h3 class="highlight mb-1">03. Create</h3>
+        <p class="text-secondary">Building the future of intelligent systems.</p>
+    </div>
+</section>
+{% endblock %}
